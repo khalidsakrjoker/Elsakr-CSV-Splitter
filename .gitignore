@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Build Folders (NEVER COMMIT)
+build/
+dist/
+*.spec
+
+# Releases & Archives (Manually uploaded to GitHub Releases, NOT Repo)
+releases/
+*.zip
+*.rar
+*.exe
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
